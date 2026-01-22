@@ -203,7 +203,7 @@ abgeschlossen in $L$ ist.
 
 \ref{prop:1.10:4} besagt, dass für jedes $f\in L$ die Reihe
 \begin{align*}
-\sum\limits_{j=1}^\infty \lin{f,e_j}\sqrt{\frac{2}{\pi}} \sin(j,\cdot)
+\sum\limits_{j=1}^\infty \lin{f,e_j}\sqrt{\frac{2}{\pi}} \sin(j\cdot)
 \end{align*}
 in $\LL^2([0,\pi])$ konvergiert. Das heißt aber nicht, dass sie auch punktweise
 gegen $f$ konvergiert!\bsphere
@@ -238,7 +238,7 @@ bijektive, lineare und Skalarprodukt erhaltende Abbildung.}.\fishhere
 
 \subsection{Operatoren und Eigenwerte}
 
-Wir wollen jetzt konkrekt mit Fourierreihen rechnen. Dazu werden wir die
+Wir wollen jetzt konkret mit Fourierreihen rechnen. Dazu werden wir die
 Zusammenhänge von Fourierreihen und Operatoren studieren und beispielsweise
 Ableitungsoperatoren durch Fourierreihen beschreiben.
 
@@ -745,7 +745,7 @@ nur endliche Vielfachheit hat.
   \item $\forall j\in\N: A_j\neq 0$ und daher ist $\lambda_{j+1}\neq 0$.
   Eigenwerte zu verschiedenen Eigenwerten sind orthogonal. Führt man nun in
   jedem Eigenraum Gram-Schmidt durch, erhält man ein ONS $(e_j)$ aus
-  Eigenfunktionen mit $Ae_j = \lambda_j e_j$ und $(\abs{\lambda_j})$ monton
+  Eigenfunktionen mit $Ae_j = \lambda_j e_j$ und $(\abs{\lambda_j})$ monoton
   fallend.
   
   Angenommen $\neg(\lambda_j \to 0)$ dann existiert ein $\ep > 0$ mit
@@ -856,7 +856,7 @@ So erhalten wir
 \begin{align*}
 v''w - c^2 vw'' = 0,
 \end{align*}
-wordurch sich für  $v,w\neq 0$ ergibt,
+wodurch sich für  $v,w\neq 0$ ergibt,
 \begin{align*}
 \frac{v''}{v} = c^2\frac{w''}{w} = \const := \lambda.
 \end{align*}
@@ -1004,7 +1004,7 @@ $A$ (oder zu (1.1)), falls
 \begin{pspicture}(-0.8,-0.8)(4.8,3)
 
 \psaxes[labels=none,ticks=none]{->}%
- (0,0)(-0.5,-0,5)(3,3)[,-90][,0]
+ (0,0)(-0.5,-0.5)(3,3)[,-90][,0]
 
 \psxTick(0.5){a}
 \psxTick(2.5){b}
@@ -1197,7 +1197,7 @@ u_2\frac{1}{p}\left(-p'u_1'+qu_1 -\lambda ru_1\right)\\
 = -\frac{p'}{p}W(x),\\
 W'(x) &= -\frac{p'}{p}W(x).
 \end{align*}
-Dies ist eine spearierbare Differentialgleichung. Durch Nachrechnen erhält man
+Dies ist eine separierbare Differentialgleichung. Durch Nachrechnen erhält man
 $W(x) = \frac{c}{p(x)}$. $\{u_1,u_2\}$ ist linear unabhängig, also ist
 $W(x)\neq 0$ und daher $c\neq 0$. Setze
 \begin{align*}
@@ -1219,7 +1219,7 @@ Dann ist $G$ eine Greensche Funktion, denn
 &x > \xi \Rightarrow G(\cdot,\xi) = -\frac{1}{c}u_1(\xi)u_2 \Rightarrow
 \tilde{A}G(\cdot,\xi) = 0,\; R_2G(\cdot,\xi) = 0.
 \end{align*}
-\item Für den Sprung an der Diagonlen erhält man,
+\item Für den Sprung an der Diagonale erhält man,
 \begin{align*}
 \partial_1 G(\xi+0,\xi)- \partial_1G(\xi-0,\xi) &=
 -\frac{1}{c}\left(u_1(\xi)u_2'(\xi) - u_1'(\xi)u_2(\xi)\right) \\ &=
@@ -1453,7 +1453,7 @@ aussagen können.
 
 \begin{proof}[Beweis der Propostion.]
 \begin{enumerate}[label=\arabic{*}.)]
-\item \textit{Anfangsbedinung}.
+\item \textit{Anfangsbedingung}.
 \begin{align*}
 u(0,x) = \sum\limits_{j=1}^\infty
 1\cdot \lin{\frac{1}{c}g_0,\frac{1}{c}u_j}u_j(x) \overset{!}{=} g_0(x),
@@ -1543,7 +1543,7 @@ lässt sich somit mit (1.5) vertauschen.
 \cos\left(\sqrt{\lambda_j}t\right)\lin{\frac{1}{c}g_0,\frac{1}{c}u_j}u_j''(x)
 \end{align*}
 konvergiert ebenfalls gleichmäßig (siehe (*)), da $u_j$ die
-Differentialgleichung efüllt. Setze
+Differentialgleichung erfüllt. Setze
 \begin{align*}
 \underbrace{\sum\limits_{j=1}^\infty
 \cos\left(\sqrt{\lambda_j}t\right)\lin{\frac{1}{c}g_0,\frac{1}{c}u_j}u_j'(x)}_{(***)},
@@ -1706,7 +1706,7 @@ wobei (**) stetig ergänzbar bei $t=0$.\fishhere
 
 Für den Beweis benötigen wir noch etwas Vorbereitung.
 
-\begin{prop}[Krierium von Dini]
+\begin{prop}[Kriterium von Dini]
 \label{prop:1.53}
 Es sei $f\in\LL^1([-\pi,\pi])$, $2\pi$-periodisch fortgesetzt, $x\in[-\pi,\pi]$
 und
@@ -1943,9 +1943,9 @@ für $n > N_\ep$ und unabhängig von $x$.\qedhere
 
 \begin{bem}
 \label{bem:1.57}
-Wenn $f\in C^1(\R^\to\R)$ und $2\pi$-periodisch, dann gilt
+Wenn $f\in C^1(\R\to\R)$ und $2\pi$-periodisch, dann gilt
 \begin{align*}
-\abs{f(x)-f(x')} \overset{\text{MWS}}{\le} \abs{f'(xi)}\abs{x-x'} \le
+\abs{f(x)-f(x')} \overset{\text{MWS}}{\le} \abs{f'(\xi)}\abs{x-x'} \le
 \max\limits_\R \abs{f'}\abs{x-x'},
 \end{align*}
 und damit ist die Lipschitz-Bedingung erfüllt.\maphere
@@ -2072,7 +2072,7 @@ abschließend welche Bedingungen gestellt werden müssen.
 &y(x) = \sum\limits_{j=-\infty}^\infty \lin{y,f_j} f_j(x),\\
 &y'(x) = \sum\limits_{j=-\infty}^\infty \lin{y,f_j} f_j'(x) =
 \sum\limits_{j=-\infty}^\infty \lin{y,f_j} \frac{ij\pi}{L}f_j(x),\\
-&y'(x) = \sum\limits_{j=-\infty}^\infty \lin{y,f_j} f_j''(x) =
+&y''(x) = \sum\limits_{j=-\infty}^\infty \lin{y,f_j} f_j''(x) =
 \sum\limits_{j=-\infty}^\infty \lin{y,f_j} \frac{i^2j^2\pi^2}{L^2}f_j(x).
 \end{align*}
 Wir gehen hier davon aus, dass Ableitung und Reihe vertauschbar sind. Setze

@@ -22,7 +22,7 @@ Der \emph{Schwartzraum}\footnote{Laurent Schwartz (* 5. März 1915 in Paris; †
 Mit
 \begin{align*}
 d(f,g) = \sum\limits_{j,k=0}^\infty
-\frac{1}{2^{j+k}}\frac{\norm{f-g}_{j,k}}{1-\norm{f-g}_{j,k}}
+\frac{1}{2^{j+k}}\frac{\norm{f-g}_{j,k}}{1+\norm{f-g}_{j,k}}
 \end{align*}
 wird $\SS(\R)$ zu einem vollständigen metrischen Raum.\maphere
 \end{bem}
@@ -36,7 +36,7 @@ wird $\SS(\R)$ zu einem vollständigen metrischen Raum.\maphere
   
 \begin{align*}
 f_3(x) = \begin{cases}e^{-\frac{1}{1-x^2}}, &
-  x<1\\ 0, & x \ge 1\end{cases}.
+  \abs{x}<1\\ 0, & \abs{x} \ge 1\end{cases}.
 \end{align*}
 \begin{figure}[H]
 \centering
@@ -414,7 +414,7 @@ u(x) = \frac{1}{\sqrt{2\pi}}\int\limits_{-\infty}^\infty
 \frac{\hat{f}(\omega)}{\omega^4+\alpha^4} e^{i\omega x}\domega.
 \end{align*}
 
-Wir wollen nun unsere Annhame überprüfen.
+Wir wollen nun unsere Annahme überprüfen.
 \begin{align*}
 f\in\SS(\R)\Rightarrow \hat{f}\in\SS(\R) \Rightarrow
 \frac{\hat{f}}{\cdot^4+\alpha^4}\in\SS(\R) \Rightarrow u\in\SS(\R).
@@ -871,7 +871,7 @@ Wir erhalten,
 \subsection{Fortsetzung der Fouriertransformation}
 
 Die Fouriertransformation ist eine lineare invertierbare Abbildung. Die 
-Plancharell Gleichung besagt außerdem, dass sie die $\LL^2$-Norm erhält,
+Plancherel Gleichung besagt außerdem, dass sie die $\LL^2$-Norm erhält,
 \begin{align*}
 \norm{\hat{f}}_2 = \norm{f}_2.
 \end{align*}
@@ -949,7 +949,7 @@ beschränkt.
 \item \textit{$\tilde{T}$ ist eindeutig}. $\tilde{T}$ ist beschränkt also
 stetig, sei $x_0\in L$, $(x_n)$ in $D(T)$ mit $x_n\to x_0$, dann gilt
 \begin{align*}
-\tilde{T}x_n = \lim\limits_{n\to\infty} \tilde{T}x_n \lim\limits_{n\to\infty}
+\tilde{T}x_0 = \lim\limits_{n\to\infty} \tilde{T}x_n = \lim\limits_{n\to\infty}
 Tx_n. 
 \end{align*}
 Es gibt also nur eine Möglichkeit, $T$ fortzusetzen.
@@ -1249,7 +1249,7 @@ Ff(\omega) \to 0,\quad \text{für }\omega\to\pm\infty.\qedhere
 \label{prop:2.32}
 Sei $f\in\LL^1(\R)$, $x\in\R$ und
 \begin{align*}
-\exists \delta > 0 \int\limits_{-\delta}^\delta 
+\exists \delta > 0 : \int\limits_{-\delta}^\delta 
 \abs{\frac{f(t+x)-f(x)}{t}}\dt < \infty.\quad\text{Dini Bedingung}
 \end{align*}
 Dann konvergiert das uneigentliche Integral
@@ -1315,7 +1315,7 @@ f^{(k)}(x)\to 0,&& \text{für } \abs{x}\to\infty,\quad k=0,1,\ldots,j,
 \end{align*}
 dann gilt
 \begin{align*}
-Ff^{(k)}(\omega) = i\omega^k Ff(\omega),&& k=0,1,\ldots,j,
+Ff^{(k)}(\omega) = (i\omega)^k Ff(\omega),&& k=0,1,\ldots,j,
 \end{align*}
 insbesondere gilt $\omega^j Ff(\omega)\to 0$ für $\omega\to\pm\infty$.\fishhere
 \end{enumerate}
@@ -1326,7 +1326,7 @@ insbesondere gilt $\omega^j Ff(\omega)\to 0$ für $\omega\to\pm\infty$.\fishhere
 \begin{align*}
 \frac{Ff(\omega+h)-Ff(\omega)}{h} =
 \frac{1}{\sqrt{2\pi}}\int\limits_{-\infty}^\infty
-f(x)\frac{e^{-ix(\omega+h)}-e^{i\omega x}}{h}\dx.
+f(x)\frac{e^{-ix(\omega+h)}-e^{-i\omega x}}{h}\dx.
 \end{align*}
 Der Integrand konvergiert punktweise gegen $-ixe^{-ix\omega}$. Es gilt
 \begin{align*}
@@ -1347,7 +1347,7 @@ Mit \ref{prop:2.30} und \ref{prop:2.31} folgt
 \item Sei $j=1$.
 \begin{align*}
 \sqrt{2\pi} (Ff')(\omega) &= \int\limits_{-\infty}^\infty f'(x)e^{-i\omega x}\dx
-\\ &\overset{\small\text{part.int.}}{=} \underbrace{f(x)e^{i\omega
+\\ &\overset{\small\text{part.int.}}{=} \underbrace{f(x)e^{-i\omega
 x}\bigg|_{-\infty}^\infty}_{=0} + \int\limits_{-\infty}^\infty
 f(x)(-i\omega)e^{-i\omega x}\dx \\ &= i\omega Ff(\omega)\sqrt{2\pi}.\qedhere
 \end{align*}
@@ -1381,7 +1381,7 @@ $\alpha\in\N_0^n$ heißt \emph{Multiindex}. Setze
 \end{align*}
 Für $\alpha,\beta\in\N_0^n$ und $\alpha,\beta$ vergleichbar gilt,
 \begin{align*}
-\alpha\le \beta \Leftrightarrow \alpha_1\le \beta_1, \ldots, \alpha_n\le.
+\alpha\le \beta \Leftrightarrow \alpha_1\le \beta_1, \ldots, \alpha_n\le
 \beta_n.
 \end{align*}
 Die Multiindize-Potenz ist definiert als,
@@ -1405,7 +1405,7 @@ Der Multiindize-Binominalkoeffizient ist
 \begin{bspn}
 Im $\R^3$ sei $\alpha=(0,1,4)$, dann ist
 \begin{align*}
-D^\alpha f = \frac{\partial^5}{\partial^1 x_1\partial^4 x_3}.\bsphere
+D^\alpha f = \frac{\partial^5}{\partial x_2\partial^4 x_3}.\bsphere
 \end{align*}
 \end{bspn}
 
@@ -1453,7 +1453,7 @@ x}\domega.
 i^{\abs{\alpha}} \omega^\alpha \hat{f}(\omega),\\
 &\widehat{x^\alpha f} = i^{\abs{\alpha}}D^\alpha \hat{f}.
 \end{align*}
-\item Mit $f*g(x) \int_\R^n f(x-y)g(y)\dy$ folgt,
+\item Mit $f*g(x) = \int_{\R^n} f(x-y)g(y)\dy$ folgt,
 \begin{align*}
 &\widehat{f\cdot g} = \frac{1}{(2\pi)^{n/2}}\hat{f}*\hat{g},\\
 &\widehat{f*g} = (2\pi)^{n/2} \hat{f}\cdot\hat{g}.\fishhere
@@ -1491,7 +1491,7 @@ Ff = \LL^2(\R^n)-\lim\limits_{R\to\infty}
 \frac{1}{(2\pi)^{n/2}}\int\limits_{\abs{x}\le R}f(x)e^{-ix\cdot}\dx.
 \end{align*}
 \item $F: \LL^1(\R^n)\to C_\infty(\R^n) := \setdef{f\in
-C^\infty(\R^n\to\C)}{f(x)\to 0\text{ für }\abs{x}\to\infty}$ und es gilt,
+C(\R^n\to\C)}{f(x)\to 0\text{ für }\abs{x}\to\infty}$ und es gilt,
 \begin{align*}
 \norm{F}_\infty := \max\limits_{\omega\in\R^n}\abs{Ff(\omega)} \le
 \frac{1}{(2\pi)^{n/2}}\norm{f}_1.\fishhere
@@ -1515,7 +1515,7 @@ Funktionentheorie verknüpft.
 \begin{prop}[Interpolation von Banachräumen]
 \label{prop:2.40}
 \begin{align*}
-&B_0 = L^q(\R^n), && 1\le 1\le \infty,\\
+&B_0 = L^q(\R^n), && 1\le q\le \infty,\\
 &B_1 = L^p(\R^n), && 1\le p\le \infty,\\
 \Rightarrow & B_t = L^{r_t}(\R^n), &&
 \frac{1}{r_t} = \frac{t}{p} + \frac{1-t}{q},\; \SS(\R^n)\text{ dicht in
@@ -1582,7 +1582,7 @@ Es gilt somit
 \Rightarrow &F: \LL^p(\R^n) \to \LL^q(\R^n),\quad 1\le p\le
 2,\quad \frac{1}{p}+\frac{1}{q} = 1\\
 &\norm{F}_{\LL^p\to\LL^{q}} \le \left(\frac{1}{(2\pi)^{n/2}}\right)^{2p-1} =
-\frac{1}{(2\pi){n(p-1/2)}}.\maphere
+\frac{1}{(2\pi)^{n(p-1/2)}}.\maphere
 \end{align*}
 \end{bemn}
 
