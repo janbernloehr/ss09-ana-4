@@ -14,7 +14,7 @@ die \emph{Dirac-Delta-Funktion} ist, d.h.
 \begin{align*}
 \int_{\R^3}\delta_0(x)\ph(x)\dx = \ph(0).
 \end{align*}
-Die Delta-Funktion weißt also jeder stetigen Funktion eine Zahl zu.
+Die Delta-Funktion weist also jeder stetigen Funktion eine Zahl zu.
 
 Im Folgenden wollen wir das Notwendige erarbeiten, um die Funktion zu
 beschreiben.
@@ -88,7 +88,7 @@ D.h. $(\nabla^\alpha \ph_j(x))$ ist Cauchy in $\C$, also existiert
 \psi_\alpha(x) = \lim\limits_{j\to\infty} \nabla^\alpha \ph_j(x) \in \C.
 \end{align*}
 Da $\nabla^\alpha \ph_j$ stetig und die Konvergenz bezüglich $x$ gleichmäßig
-ist, its $\psi_\alpha$ stetig, mehr noch, alle Ableitungen konvergieren
+ist, ist $\psi_\alpha$ stetig, mehr noch, alle Ableitungen konvergieren
 gleichmäßig, d.h. $\nabla^\alpha \psi_0 = \psi_\alpha$.
 
 Für alle $j\in\N$ ist $\supp\ph_j\subseteq K$ und daher ist auch
@@ -207,7 +207,7 @@ Da $\psi_r w\in \LL^1$ folgt mit \ref{prop:2.22},
 \begin{align*}
 &\norm{\psi_Rw - j_\ep(\psi_Rw)}_1 \to 0,\quad \text{für }\ep\downarrow 0,\\
 \Rightarrow &\psi_R w = 0,\mufu\\
-\Rightarrow &w = 0 \mufu\text{ in }\setdef{x}{\abs{x}<}R.
+\Rightarrow &w = 0 \mufu\text{ in }\setdef{x}{\abs{x}<R}.
 \end{align*}
 \item \textit{Zusammenfassen}.
 \begin{align*}
@@ -240,7 +240,7 @@ $T\in D'(\R^n)$ heißt \emph{regulär}, falls $\exists u\in \LL_\loc^1(\R^n) : T
 eine singuläre Distribution.
 \item Sei $n=1$ und
 \begin{align*}
-T\ph := \lim\limits_{\ep\downarrow 0} \left( \int\limits_{-\infty}^\ep
+T\ph := \lim\limits_{\ep\downarrow 0} \left( \int\limits_{-\infty}^{-\ep}
 \frac{\ph(x)}{x}\dx + \int\limits_{\ep}^\infty \frac{\ph(x)}{x}\dx \right)
 = \mathrm{CH}\left(\int\limits_{-\infty}^\infty \frac{\ph(x)}{x} \right), 
 \end{align*}
@@ -415,7 +415,7 @@ Seien $T\in D'(\R^n)$ und $\ph\in D(\R^n)$,
 \begin{align*}
 \D^\alpha (\D^\beta T)(\ph) &= (-1)^{\abs{\alpha}}(\D^\beta T)(\nabla^\alpha
 \ph) = (-1)^{\abs{\alpha}+\abs{\beta}}T(\nabla^\beta(\nabla^\alpha\ph))\\
-&= (-1^{\abs{\alpha+\beta}} T(\nabla^{\alpha+\beta}\ph) =
+&= (-1)^{\abs{\alpha+\beta}} T(\nabla^{\alpha+\beta}\ph) =
 \D^{\alpha+\beta}T(\ph).\qedhere\maphere
 \end{align*}
 \end{proof}
@@ -423,7 +423,7 @@ Seien $T\in D'(\R^n)$ und $\ph\in D(\R^n)$,
 \end{bem}
 
 \begin{bsp}
-\label{bps:3.15}
+\label{bsp:3.15}
 \begin{enumerate}[label=\arabic{*}.)]
   \item Setze $f(x) = \begin{cases} x, & x > 0,\\ 0, & x\le 0,\end{cases}$ dann
   gilt für die Distributionenableitung,
@@ -439,7 +439,7 @@ Mathematiker und Physiker.}. Der Wert an der Stelle $x=0$ ist ohne Bedeutung
 da $f$ eine reguläre Distribution ist, d.h. $h\in\LL_\loc^1$.
 \begin{proof}
 \begin{align*}
-\D T_f(\ph) &= -T_f(\ph' = -\int\limits_0^\infty x\ph'(x)\dx = 
+\D T_f(\ph) &= -T_f(\ph') = -\int\limits_0^\infty x\ph'(x)\dx = 
 -\underbrace{x\ph(x)\bigg|_{0}^\infty}_{=0} + \int\limits_{0}^\infty \ph(x)\dx\\
 &= T_h(\ph).\qedhere
 \end{align*}
@@ -455,7 +455,7 @@ und $f(x_0+0)$ sowie $f(x_0-0)$ existieren. Dann gilt
 \begin{align*}
 \D f = f' + \left(f(x_0 +0) - f(x_0-0)\right)\delta_{x_0}.
 \end{align*}
-$f'$ bezeichnet hier die klassische Abbleitung von $f$. Der Wert bei $x_0$
+$f'$ bezeichnet hier die klassische Ableitung von $f$. Der Wert bei $x_0$
 spielt wieder keine Rolle.
 
 Wir erkennen das folgende Schema,
@@ -464,7 +464,7 @@ Wir erkennen das folgende Schema,
 &\text{Endlicher Sprung} &&\overset{\text{Ableitung}}{\longrightarrow}
 &&\delta\text{-Distribution}.
 \end{align*}
-\item $\D^\alpha \delta_0(\ph) = (-1)^\alpha \delta_0(\nabla^\alpha \ph$.
+\item $\D^\alpha \delta_0(\ph) = (-1)^{\abs{\alpha}} \delta_0(\nabla^\alpha \ph)$.
 \item Setze $f(x) = \begin{cases}\frac{1}{\abs{x}},&\text{für
 }x\in\R^3\setminus\setd{0}\\ 0, & x = 0\end{cases}$.
 \begin{enumerate}[label=\alph{*})]
@@ -553,7 +553,7 @@ Sei $(T_j)$ Folge in $D'(\R^n)$.
 \end{align*}
 Sei also $\ph\in C_0^\infty(\R^n)$, so gilt
 \begin{align*}
-\D^\alpha T_j(\ph) = (-1)^{\abs{\alpha}}T_j(\nabla^\alpha \ph) =
+\D^\alpha T_j(\ph) = (-1)^{\abs{\alpha}}T_j(\nabla^\alpha \ph)
 \to  (-1)^{\abs{\alpha}}T(\nabla^\alpha \ph) = \D^\alpha T(\ph).
 \end{align*}
 ``\ref{prop:3.16:2}'': Folgt aus \ref{prop:3.16:1} mit
@@ -574,7 +574,7 @@ T_j
 f_j(x) = 
 \begin{cases}
 0, & x < 0,\\
-x^j, & x \le 1,\\
+x^j, & 0 \le x \le 1,\\
 1, & x > 1,
 \end{cases}
 \overset{\text{punktw.}}{\to}
@@ -603,7 +603,7 @@ x^j\ph'(x)\dx}_{\to 0} + \underbrace{\int\limits_{1}^\infty
 \ph'(x)\dx}_{=\ph(1)} \to \delta_1(\ph).
 \end{align*} 
 \end{enumerate}
-\item Betrachte $f(x) = \frac{\pi}{4}\abs{x}$ für $-\pi\le \pi$,
+\item Betrachte $f(x) = \frac{\pi}{4}\abs{x}$ für $-\pi\le x \le \pi$,
 $2\pi$-periodisch fortgesetzt.
 \begin{figure}[H]
 \centering
@@ -648,7 +648,7 @@ $2\pi$-periodisch fortgesetzt.
 
 Die Fourierreihe von $f$ ist gegeben durch,
 \begin{align*}
-g_n(x) = \frac{\pi^2}{8} - \left(\cos x + \frac{\cos 3x}{x} + \frac{\cos 5x}{x}
+g_n(x) = \frac{\pi^2}{8} - \left(\cos x + \frac{\cos 3x}{9} + \frac{\cos 5x}{25}
 +  \ldots\right).
 \end{align*}
 $f$ ist hölderstetig, d.h. $g_n\unito f$ glm.
@@ -787,7 +787,7 @@ D.h. $T_u = T_v$ in $O$.
 \end{enumerate}
 \end{bsp}
 
-\begin{prop}[Ableitung ist lokale Opperation]
+\begin{prop}[Ableitung ist lokale Operation]
 \label{prop:3.22}
 Wenn $T=S$ in $O$, dann gilt
 \begin{align*}
@@ -1042,7 +1042,7 @@ $\supp\ph\subseteq [-R,R]^{n+m}$, dann ist $\ph(x,\cdot) =0$ für $\abs{x_j}>R$
 unabhängig von $\cdot$ und daher ist auch $\psi(x) = S(\ph(x,\cdot)) = 0$ außerhalb von
 $[-R,R]^n$.
 \item $\supp\ph_j \subseteq [-R,R]^{n+m}$ daher ist $\supp\psi_j\subseteq
-[-R,R]^n$. Mit \ref{prop:3.36} folgt,
+[-R,R]^n$. Mit \ref{prop:3.26} folgt,
 \begin{align*}
 S(\xi) \le c\max\limits_{\abs{\beta}\le k}\norm{\nabla^\beta \xi}_\infty,
 \end{align*}
@@ -1075,7 +1075,7 @@ T_u\times T_v = T_{u(x)\cdot v(y)}.
 \item\label{prop:3.36:3} Seien $\ph_1\in C_0^\infty(\R^n)$, $\ph_2\in
 C_0^\infty(\R^m)$ und $\ph(x,y)=\ph_1(x)\ph_2(y)$, so gilt
 \begin{align*}
-T(\ph_1)S(\ph_2).
+(T\times S)(\ph) = T(\ph_1)S(\ph_2).
 \end{align*}
 \item\label{prop:3.36:4} $\supp T\times S = \supp T\times \supp S$.\fishhere
 \end{enumerate}
@@ -1193,7 +1193,7 @@ Also ist $\supp T\times S\cap \supp\ph_j\subseteq K:=\supp T\times S\cap
 Sei $\psi\in C_0^\infty(\R^n)$, $\psi=1$ auf $K$ und $\tph_j(x,y) =
 \ph_j(x+y)$, dann gilt
 \begin{align*}
-T*S(\ph_j) = T\times S(\tph_j) = T\times S(\underbrace{\psi\tphi_j}_{\Dto 0})
+T*S(\ph_j) = T\times S(\tph_j) = T\times S(\underbrace{\psi\tph_j}_{\Dto 0})
 \to 0,
 \end{align*}
 denn $\supp\psi\tph_j\subseteq \supp\psi$ und $\nabla^\alpha (\psi\ph_j)
@@ -1234,7 +1234,7 @@ S_y(T_x(\psi(x,y)\ph(y+x))) = S*T(\ph).
 \end{align*}
 Für $\ph_1,\ph_2\in C_0^\infty(\R^n)$ gilt
 \begin{align*}
-T_x(S_y(\ph_1(x)\ph_2(y))) &\overset{\ref{prop:3.30:3}}{=} T(\ph_1)S(\ph_2) =
+T_x(S_y(\ph_1(x)\ph_2(y))) &\overset{\ref{prop:3.36:3}}{=} T(\ph_1)S(\ph_2) =
 S(\ph_2)T(\ph_1) \\ &= S_y\times T_x(\ph_1(x)\ph_2(y)),
 \end{align*}
 $\Rightarrow T_x\times S_y(\ph) = S_y\times T_x(\ph)$
